@@ -1,0 +1,31 @@
+# Il file .env contiene password reali e NON deve mai essere committato.
+.env
+
+# --- Certificati SSL ---
+*.key
+*.crt
+*.pem
+*.csr
+
+# --- File di Sistema Operativo ---
+# Mac
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Linux
+*~
+
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# --- Docker ---
+docker-compose.override.yml
+*.log
